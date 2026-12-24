@@ -1,136 +1,114 @@
 <div align="center">
-
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2240,100:5b3b8c&height=210&section=header&text=Srushti%20Chordiya&fontSize=52&fontColor=e6edf3&fontAlignY=38&desc=ML%20%26%20AI%20Engineer%20%C2%B7%20Building%20Systems%2C%20Not%20Just%20Notebooks&descSize=16&descAlignY=60&descColor=c0caf5&animation=fadeIn" width="100%" alt="Srushti Chordiya Banner" />
-
-<!-- Animated Tagline -->
-<a href="https://github.com/srushtichordia-hash">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Aspiring+ML+%26+AI+Engineer+%7C+B.Tech+Student;NLP+%C2%B7+Computer+Vision+%C2%B7+Agentic+AI+Security;Road+to+GSoC+2027+%E2%80%94+Open+Source+Builder;Math+%E2%86%92+Code+%E2%86%92+Production" alt="Typing SVG" />
-</a>
+  <img src="./assets/header.svg" width="100%" alt="Srushti Chordiya — ML & AI Engineer" />
+</div>
 
 <br />
 
-<!-- Social & Status Pills -->
-<p>
+<div align="center">
   <a href="https://linkedin.com/in/srushti-chordiya">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-09090b?style=flat-square&logo=linkedin&logoColor=a1a1aa&labelColor=09090b" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="mailto:srushtichordia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-09090b?style=flat-square&logo=gmail&logoColor=a1a1aa&labelColor=09090b" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Pune%2C%20India-0d1117?style=for-the-badge&logo=googlemaps&logoColor=9ece6a" alt="Location" />
-  <img src="https://img.shields.io/badge/GSoC%202027-In%20Progress-bb9af7?style=for-the-badge&logo=googlesummerofcode&logoColor=0d1117" alt="GSoC 2027" />
-</p>
-
+  &nbsp;
+  <a href="https://github.com/srushtichordia-hash?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-09090b?style=flat-square&logo=github&logoColor=a1a1aa&labelColor=09090b" alt="Repositories" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/FOCUS-ML%20%26%20AI%20ENGINEERING-141122?style=flat-square&labelColor=09090b&color=818cf8" alt="Focus" />
 </div>
 
----
+<br />
 
-### `~/about.py`
+<div align="center">
+  <img src="./assets/quote.svg" width="100%" alt="Fun Fact: Every machine learning model is just mathematics in disguise." />
+</div>
 
-```python
-class Srushti:
-    role      = "Aspiring ML & AI Engineer | B.Tech Student"
-    location  = "Pune, India"
-    building  = ["Reliable AI Agents", "Evaluation-First NLP", "Explainable Vision"]
-    currently = "Prepping for GSoC 2027 & implementing ML math from scratch"
-    fun_fact  = "I believe every machine learning model is just mathematics in disguise."
-```
+<br />
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### Featured Builds
+### Selected Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/srushtichordia-hash/AgentShield"><strong>AgentShield</strong></a><br />
-      <sub>Runtime security & provenance-aware authorization gateway for autonomous AI agents.</sub><br /><br />
-      <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat-square&logo=fastapi&logoColor=7dcfff" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Gemini_API-1a1b27?style=flat-square&logo=google&logoColor=7aa2f7" alt="Gemini" />
-      <img src="https://img.shields.io/badge/Cloud_Run-1a1b27?style=flat-square&logo=googlecloud&logoColor=bb9af7" alt="Cloud Run" />
-      <img src="https://img.shields.io/badge/SQLite%2FFirestore-1a1b27?style=flat-square&logo=sqlite&logoColor=9ece6a" alt="Storage" />
+      <p>
+        <sub><code>01</code> &nbsp;·&nbsp; AI SECURITY</sub><br />
+        <strong><a href="https://github.com/srushtichordia-hash/AgentShield">AgentShield ↗</a></strong><br />
+        <sub>Runtime security &amp; provenance-aware authorization gateway for autonomous AI agents.</sub>
+      </p>
+      <sub><code>FastAPI</code> · <code>Pydantic v2</code> · <code>Gemini</code> · <code>Cloud Run</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/srushtichordia-hash/paperdna"><strong>PaperDNA</strong></a><br />
-      <sub>NLP research discovery engine mapping claim agreement, conflict & evidence traceability with 576 offline tests.</sub><br /><br />
-      <img src="https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=7aa2f7" alt="Python" />
-      <img src="https://img.shields.io/badge/NLI_%26_Embeddings-1a1b27?style=flat-square&logo=huggingface&logoColor=e0af68" alt="NLI" />
-      <img src="https://img.shields.io/badge/React_%2B_TS-1a1b27?style=flat-square&logo=react&logoColor=7dcfff" alt="React" />
-      <img src="https://img.shields.io/badge/CI-pytest-9ece6a?style=flat-square&logo=githubactions&logoColor=0d1117" alt="CI" />
+      <p>
+        <sub><code>02</code> &nbsp;·&nbsp; SCIENTIFIC NLP</sub><br />
+        <strong><a href="https://github.com/srushtichordia-hash/paperdna">PaperDNA ↗</a></strong><br />
+        <sub>Discovery engine mapping claim agreement, conflict &amp; evidence graphs — 576 offline tests + CI.</sub>
+      </p>
+      <sub><code>Python</code> · <code>NLI</code> · <code>Embeddings</code> · <code>React / TS</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/srushtichordia-hash/Breast-Cancer-Histopathology-Detection-Transfer-Learning-Explainable-AI-"><strong>Breast Cancer Histopathology AI</strong></a><br />
-      <sub>Deep learning classification with ResNet50 transfer learning, Grad-CAM explainability & modular train/eval pipeline.</sub><br /><br />
-      <img src="https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=f7768e" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/OpenCV-1a1b27?style=flat-square&logo=opencv&logoColor=7dcfff" alt="OpenCV" />
-      <img src="https://img.shields.io/badge/Grad--CAM-1a1b27?style=flat-square" alt="Grad-CAM" />
-      <img src="https://img.shields.io/badge/Streamlit-1a1b27?style=flat-square&logo=streamlit&logoColor=f7768e" alt="Streamlit" />
+      <p>
+        <sub><code>03</code> &nbsp;·&nbsp; COMPUTER VISION</sub><br />
+        <strong><a href="https://github.com/srushtichordia-hash/Breast-Cancer-Histopathology-Detection-Transfer-Learning-Explainable-AI-">Histopathology AI ↗</a></strong><br />
+        <sub>ResNet50 transfer learning &amp; Grad-CAM explainability with a modular train / eval pipeline.</sub>
+      </p>
+      <sub><code>PyTorch</code> · <code>OpenCV</code> · <code>Grad-CAM</code> · <code>Streamlit</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/srushtichordia-hash/Retail-Demand-Intelligence-System-"><strong>Retail Demand Intelligence</strong></a><br />
-      <sub>End-to-end demand forecasting, anomaly detection & interactive business intelligence dashboard.</sub><br /><br />
-      <img src="https://img.shields.io/badge/Scikit--learn-1a1b27?style=flat-square&logo=scikitlearn&logoColor=e0af68" alt="Scikit-learn" />
-      <img src="https://img.shields.io/badge/Pandas-1a1b27?style=flat-square&logo=pandas&logoColor=bb9af7" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Forecasting-1a1b27?style=flat-square" alt="Forecasting" />
-      <img src="https://img.shields.io/badge/Streamlit-1a1b27?style=flat-square&logo=streamlit&logoColor=f7768e" alt="Streamlit" />
+      <p>
+        <sub><code>04</code> &nbsp;·&nbsp; TIME SERIES</sub><br />
+        <strong><a href="https://github.com/srushtichordia-hash/Retail-Demand-Intelligence-System-">Retail Demand Intelligence ↗</a></strong><br />
+        <sub>End-to-end demand forecasting, anomaly detection &amp; interactive analytics dashboard.</sub>
+      </p>
+      <sub><code>Scikit-learn</code> · <code>Pandas</code> · <code>Forecasting</code></sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>Also implementing ML &amp; linear algebra primitives from scratch in <a href="https://github.com/srushtichordia-hash/TensorTonic-Solutions"><strong>TensorTonic-Solutions</strong></a> · Merged contributor to <a href="https://github.com/udlbook/udlbook/pull/350"><strong>udlbook/udlbook #350</strong></a> (10k+ ⭐)</sub>
+  <sub>
+    <strong>Open Source</strong> &nbsp;·&nbsp; Merged PR at <a href="https://github.com/udlbook/udlbook/pull/350"><code>udlbook/udlbook#350</code></a> (10.2k ⭐)
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <strong>Math First</strong> &nbsp;·&nbsp; <a href="https://github.com/srushtichordia-hash/TensorTonic-Solutions"><code>TensorTonic-Solutions</code></a>
+  </sub>
 </p>
 
----
+<br />
 
-### Tech Stack
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<div align="center">
+### Stack
 
-**ML & Data** &nbsp;
-![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7aa2f7)
-![PyTorch](https://img.shields.io/badge/PyTorch-1a1b27?style=for-the-badge&logo=pytorch&logoColor=f7768e)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1a1b27?style=for-the-badge&logo=scikitlearn&logoColor=e0af68)
-![NumPy](https://img.shields.io/badge/NumPy-1a1b27?style=for-the-badge&logo=numpy&logoColor=7dcfff)
-![Pandas](https://img.shields.io/badge/Pandas-1a1b27?style=for-the-badge&logo=pandas&logoColor=bb9af7)
-![OpenCV](https://img.shields.io/badge/OpenCV-1a1b27?style=for-the-badge&logo=opencv&logoColor=9ece6a)
+| Layer | Tools |
+| :--- | :--- |
+| **ML & Data** | `Python` · `PyTorch` · `Scikit-learn` · `NumPy` · `Pandas` · `OpenCV` |
+| **AI & Backend** | `FastAPI` · `Pydantic` · `Hugging Face` · `SQL` · `React` · `Streamlit` |
+| **Infra & Quality** | `Docker` · `Git` · `GitHub Actions` · `pytest` · `Google Cloud` |
 
-**Backend & AI Systems** &nbsp;
-![FastAPI](https://img.shields.io/badge/FastAPI-1a1b27?style=for-the-badge&logo=fastapi&logoColor=7dcfff)
-![Pydantic](https://img.shields.io/badge/Pydantic-1a1b27?style=for-the-badge&logo=pydantic&logoColor=f7768e)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-1a1b27?style=for-the-badge&logo=huggingface&logoColor=e0af68)
-![SQL](https://img.shields.io/badge/SQL-1a1b27?style=for-the-badge&logo=sqlite&logoColor=7aa2f7)
-![React](https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=7dcfff)
-![Streamlit](https://img.shields.io/badge/Streamlit-1a1b27?style=for-the-badge&logo=streamlit&logoColor=f7768e)
+<br />
 
-**Engineering & Cloud** &nbsp;
-![Docker](https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=7aa2f7)
-![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=f7768e)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1b27?style=for-the-badge&logo=githubactions&logoColor=9ece6a)
-![pytest](https://img.shields.io/badge/pytest-1a1b27?style=for-the-badge&logo=pytest&logoColor=7dcfff)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-1a1b27?style=for-the-badge&logo=googlecloud&logoColor=bb9af7)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-</div>
-
----
-
-### GitHub Pulse
+### Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=srushtichordia-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srushtichordia-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
+  <img height="162" src="https://github-readme-stats.vercel.app/api?username=srushtichordia-hash&show_icons=true&hide_border=true&bg_color=09090b&title_color=e4e4e7&icon_color=818cf8&text_color=a1a1aa&ring_color=22d3ee" alt="GitHub Stats" />
+  &nbsp;
+  <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srushtichordia-hash&layout=compact&hide_border=true&bg_color=09090b&title_color=e4e4e7&text_color=a1a1aa" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <picture>
-    <img src="https://raw.githubusercontent.com/srushtichordia-hash/srushtichordia-hash/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/srushtichordia-hash/srushtichordia-hash/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Graph Snake" />
 </div>
 
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b3b8c,50:1f2240,100:0d1117&height=100&section=footer" width="100%" alt="Footer" />
+<p align="center">
+  <sub><code>B.Tech Student · Pune, IN · Building toward GSoC 2027</code></sub>
+</p>
