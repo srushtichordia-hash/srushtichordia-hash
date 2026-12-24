@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="100%" height="100%" role="img" aria-label="Srushti Chordiya - ML and AI Engineer">
+  <defs>
+    <!-- Deep obsidian canvas gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="55%" stop-color="#0e0f17" />
+      <stop offset="100%" stop-color="#131126" />
+    </linearGradient>
+
+    <!-- Subtle aurora glows -->
+    <radialGradient id="glowPurple" cx="82%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Border stroke gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.18" />
+    </linearGradient>
+
+    <!-- Accent text/bar gradient -->
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+
+    <!-- Fine architectural dot grid -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#e4e4e7" fill-opacity="0.065" />
+    </pattern>
+
+    <!-- Edge fade mask for dot grid and graph -->
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="42%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <mask id="graphMask">
+      <rect x="0" y="0" width="960" height="280" fill="url(#fadeLeft)" />
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="958" height="278" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    .pulse {
+      animation: pulseAnim 2.6s ease-in-out infinite;
+    }
+    .floatSlow {
+      animation: floatAnim 9s ease-in-out infinite;
+    }
+    .edgeFlow {
+      stroke-dasharray: 6 10;
+      animation: dashAnim 14s linear infinite;
+    }
+    .nodeGlow {
+      animation: nodePulse 4.2s ease-in-out infinite;
+    }
+    .nodeGlow2 {
+      animation: nodePulse 5.4s ease-in-out infinite 1.4s;
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes floatAnim {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes dashAnim {
+      to { stroke-dashoffset: -160; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background layers -->
+    <rect x="0" y="0" width="960" height="280" fill="url(#bg)" />
+    <rect x="0" y="0" width="960" height="280" fill="url(#dots)" />
+    <rect x="0" y="0" width="960" height="280" fill="url(#glowPurple)" />
+    <rect x="0" y="0" width="960" height="280" fill="url(#glowCyan)" />
+
+    <!-- Mathematical contour rings (right side) -->
+    <g mask="url(#graphMask)" opacity="0.55" fill="none" stroke="#a78bfa" stroke-width="0.9">
+      <ellipse cx="770" cy="145" rx="220" ry="118" stroke-opacity="0.16" />
+      <ellipse cx="770" cy="145" rx="165" ry="86" stroke-opacity="0.22" />
+      <ellipse cx="770" cy="145" rx="112" ry="56" stroke-opacity="0.28" stroke="#818cf8" />
+      <ellipse cx="770" cy="145" rx="64" ry="30" stroke-opacity="0.34" stroke="#22d3ee" />
+    </g>
+
+    <!-- Stylized neural / graph topology -->
+    <g class="floatSlow" mask="url(#graphMask)">
+      <!-- Static edges -->
+      <g stroke="#818cf8" stroke-opacity="0.22" stroke-width="1">
+        <line x1="620" y1="88" x2="705" y2="62" />
+        <line x1="620" y1="88" x2="700" y2="142" />
+        <line x1="620" y1="88" x2="710" y2="218" />
+        <line x1="635" y1="196" x2="700" y2="142" />
+        <line x1="635" y1="196" x2="710" y2="218" />
+        <line x1="705" y1="62" x2="800" y2="108" />
+        <line x1="705" y1="62" x2="795" y2="188" />
+        <line x1="700" y1="142" x2="800" y2="108" />
+        <line x1="700" y1="142" x2="795" y2="188" />
+        <line x1="710" y1="218" x2="795" y2="188" />
+        <line x1="710" y1="218" x2="800" y2="108" />
+        <line x1="800" y1="108" x2="885" y2="142" />
+        <line x1="795" y1="188" x2="885" y2="142" />
+      </g>
+
+      <!-- Animated signal flow edges -->
+      <g fill="none" stroke="url(#accent)" stroke-width="1.4" stroke-opacity="0.7" class="edgeFlow">
+        <line x1="620" y1="88" x2="700" y2="142" />
+        <line x1="700" y1="142" x2="800" y2="108" />
+        <line x1="800" y1="108" x2="885" y2="142" />
+        <line x1="635" y1="196" x2="795" y2="188" />
+      </g>
+
+      <!-- Nodes -->
+      <circle cx="620" cy="88" r="4" fill="#a78bfa" class="nodeGlow" />
+      <circle cx="635" cy="196" r="3.5" fill="#818cf8" class="nodeGlow2" />
+      <circle cx="705" cy="62" r="3.5" fill="#818cf8" class="nodeGlow2" />
+      <circle cx="700" cy="142" r="5" fill="#22d3ee" class="nodeGlow" />
+      <circle cx="700" cy="142" r="10" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="710" cy="218" r="3.5" fill="#a78bfa" class="nodeGlow" />
+      <circle cx="800" cy="108" r="4.5" fill="#c4b5fd" class="nodeGlow2" />
+      <circle cx="795" cy="188" r="4" fill="#22d3ee" class="nodeGlow" />
+      <circle cx="885" cy="142" r="5.5" fill="#e4e4e7" />
+      <circle cx="885" cy="142" r="12" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" />
+    </g>
+
+    <!-- Subtle math watermarks -->
+    <g class="mono" font-size="11" fill="#c4b5fd" fill-opacity="0.22">
+      <text x="642" y="42">∇L(θ) → 0</text>
+      <text x="808" y="242">σ(Wx + b)</text>
+      <text x="582" y="254">P(y | x)</text>
+    </g>
+
+    <!-- Left Content -->
+    <!-- Status pill -->
+    <g transform="translate(52, 52)">
+      <rect x="0" y="0" width="174" height="28" rx="14" fill="#18181b" fill-opacity="0.9" stroke="#27272a" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#34d399" class="pulse" />
+      <text x="28" y="18" class="mono" font-size="11" fill="#d4d4d8" letter-spacing="0.04em">OPEN TO GSoC 2027</text>
+    </g>
+
+    <!-- Name -->
+    <text x="52" y="136" class="title" font-size="52" fill="#fafafa">Srushti Chordiya</text>
+
+    <!-- Gradient accent line -->
+    <rect x="52" y="156" width="84" height="3" rx="1.5" fill="url(#accent)" />
+
+    <!-- Subtitle -->
+    <text x="52" y="192" class="title" font-size="18" font-weight="400" fill="#a1a1aa">
+      Building reliable <tspan fill="#e4e4e7" font-weight="600">ML &amp; AI systems</tspan>, not just notebooks.
+    </text>
+
+    <!-- Monospace metadata row -->
+    <text x="52" y="226" class="mono" font-size="12" fill="#71717a" letter-spacing="0.06em">
+      NLP  ·  COMPUTER VISION  ·  AGENTIC AI SECURITY  ·  PUNE, IN
+    </text>
+
+    <!-- Top highlight sheen -->
+    <line x1="20" y1="1.5" x2="940" y2="1.5" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="958" height="278" rx="18" ry="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
+</svg>
